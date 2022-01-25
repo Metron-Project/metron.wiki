@@ -1,1 +1,4 @@
-Welcome to the metron wiki!
+# Welcome to the Metron wiki!
+
+## Development Installation
+* If you want to hack on Metron, here's some [[installation instructions|Development-Installation]].
