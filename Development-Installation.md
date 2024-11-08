@@ -1,9 +1,9 @@
 # Note: These instructions are based on installing on Fedora Linux, so they will need to be modified accordingly depending on your operating system.
 
-#### Install Python3.8, Postgresql and Redis ####
+#### Install Python3.10, Postgresql and Redis ####
 
 1. Run the following commands in Terminal:
-    1. Install redis, postgresql, and python3.8: `sudo dnf install postgresql-server postgresql-contrib redis python3.8`
+    1. Install redis, postgresql, and python3.10: `sudo dnf install postgresql-server postgresql-contrib redis python3.8`
     2. Initialize postgresql: `sudo postgresql-setup --initdb --unit postgresql` **Note:** If you're using Ubuntu, you can skip this step.
     3. Start postgresql and redis: `sudo systemctl start postgresql redis`
     4. Change to the postgres user: `sudo su - postgres`
