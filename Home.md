@@ -4,4 +4,4 @@
 * If you want to hack on Metron, here's some [[installation instructions|Development-Installation]].
 
 ## Metron Site Templates
-* Base Template Quick Reference
+* [[Base Template Quick Reference|Base-Template-Quick-Reference]]
