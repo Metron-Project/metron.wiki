@@ -12,7 +12,7 @@ templates/
     └── messages.html
 
 static/site/css/
-└── base.css (append accessibility styles)
+└── base.css
 ```
 
 ## Block Structure in base.html
